@@ -136,7 +136,7 @@ as an additional reason to upgrade to TLS 1.3.
 
 No TLS registries {{TLS13REG}} are being closed by this document.
 Rather, this document modifies the instructions to IANA and the TLS
-Designed Experts to constrain what type of entries can be added to existing
+Designated Experts to constrain what type of entries can be added to existing
 registries.
 
 This document does not introduce any new limits on the registrations for either of
